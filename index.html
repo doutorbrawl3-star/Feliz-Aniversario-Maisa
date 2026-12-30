@@ -6,7 +6,7 @@
     <meta name="color-scheme" content="dark" />
     <link rel="icon" href="data:," />
     <title>Feliz Aniversário, Maísa! — 20 anos</title>
-    <meta name="description" content="Uma surpresa de aniversário para a Maísa, que completa 20 anos no dia 30 de dezembro." />
+    <meta name="description" content="Uma surpresa de aniversário para a Maísa, que completa 20 anos no dia 30 de dezembro &bull; Cabo Frio." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -15,17 +15,17 @@
     />
     <style>
       :root {
-        --plum-950: #18071e;
-        --plum-900: #220c2b;
-        --plum-800: #31143e;
-        --plum-700: #421c52;
+        --plum-950: #051624;
+        --plum-900: #082338;
+        --plum-800: #0d3550;
+        --plum-700: #14506e;
         --rose: #f6a5b8;
         --rose-deep: #e86a92;
         --gold: #eec27a;
         --gold-soft: #f6ddab;
         --cream: #fff6ec;
-        --lilac: #cdb0e0;
-        --muted: #dec9dc;
+        --lilac: #9fe3d0;
+        --muted: #d3e9e6;
         --ink: #3a1730;
         --shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
       }
@@ -41,7 +41,7 @@
         background:
           radial-gradient(1100px 620px at 85% -10%, rgba(232, 106, 146, 0.28), transparent 60%),
           radial-gradient(900px 560px at -10% 22%, rgba(238, 194, 122, 0.16), transparent 60%),
-          radial-gradient(1000px 700px at 50% 115%, rgba(122, 62, 160, 0.35), transparent 65%),
+          radial-gradient(1000px 700px at 50% 115%, rgba(18, 140, 160, 0.38), transparent 65%),
           linear-gradient(180deg, var(--plum-950) 0%, var(--plum-900) 45%, var(--plum-950) 100%);
         overflow-x: hidden;
         padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
@@ -90,6 +90,7 @@
       /* ---------- Hero ---------- */
       .hero {
         position: relative;
+        overflow-x: clip;
         min-height: 100svh;
         display: grid;
         align-items: center;
@@ -220,9 +221,9 @@
         height: min(74svh, 660px);
         object-fit: cover;
         object-position: center 42%;
-        border-radius: 30px;
-        border: 1px solid rgba(238, 194, 122, 0.4);
-        box-shadow: var(--shadow), 0 0 90px rgba(232, 106, 146, 0.25);
+        border-radius: 999px 999px 32px 32px;
+        border: 1px solid rgba(238, 194, 122, 0.65);
+        box-shadow: var(--shadow), 0 0 0 10px rgba(255, 246, 236, 0.06), 0 0 0 11px rgba(238, 194, 122, 0.35), 0 0 110px rgba(238, 194, 122, 0.3);
       }
 
       .seal {
@@ -301,7 +302,7 @@
       }
       .balloon.rose { background: radial-gradient(circle at 32% 28%, #ffd3de, var(--rose-deep) 72%); }
       .balloon.gold { background: radial-gradient(circle at 32% 28%, #fbeecd, #dda94f 72%); }
-      .balloon.lilac { background: radial-gradient(circle at 32% 28%, #ecdcf7, #9b72c4 72%); }
+      .balloon.lilac { background: radial-gradient(circle at 32% 28%, #d9f6ec, #3fae97 72%); }
       @keyframes floaty {
         0%, 100% { transform: translateY(0) rotate(-2deg); }
         50% { transform: translateY(-22px) rotate(2.5deg); }
@@ -652,7 +653,7 @@
         padding: 12px 20px;
         border-radius: 999px;
         border: 1px solid rgba(238, 194, 122, 0.55);
-        background: rgba(34, 12, 43, 0.88);
+        background: rgba(5, 22, 36, 0.88);
         color: var(--gold-soft);
         font: inherit;
         font-weight: 700;
@@ -663,7 +664,7 @@
         -webkit-tap-highlight-color: transparent;
         transition: transform 0.18s ease, background 0.18s ease;
       }
-      .music-btn:hover { transform: translateY(-2px); background: rgba(49, 20, 62, 0.95); }
+      .music-btn:hover { transform: translateY(-2px); background: rgba(13, 53, 80, 0.95); }
       .music-btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
       .music-btn svg { width: 18px; height: 18px; fill: currentColor; flex: none; }
       .music-btn .bars { display: none; align-items: flex-end; gap: 3px; height: 16px; }
@@ -741,7 +742,7 @@
       .gift-lid {
         position: absolute; left: 50%; bottom: 205px; transform: translateX(-50%);
         width: 292px; height: 64px; border-radius: 18px; z-index: 5;
-        background: linear-gradient(160deg, #a34a86, #7c2d68 62%, #5d1f52);
+        background: linear-gradient(160deg, #1b7a8c, #0f5268 62%, #08344a);
         box-shadow: 0 18px 34px rgba(0,0,0,.42), inset 0 2px 0 rgba(255,255,255,.35);
       }
       .gift-lid::after {
@@ -836,7 +837,7 @@
       .tier-top { width: 56%; height: 78px; border-radius: 18px 18px 12px 12px;
         background: linear-gradient(165deg, #ffd3de, var(--rose) 60%, #e87d9e); z-index: 3; }
       .tier-mid { width: 76%; height: 88px; border-radius: 18px 18px 12px 12px;
-        background: linear-gradient(165deg, #e3ccf5, #b78fd6 58%, #8d63b8); z-index: 2; }
+        background: linear-gradient(165deg, #c9efe2, #5fb8a6 58%, #2f8f7d); z-index: 2; }
       .tier-bottom { width: 98%; height: 98px; border-radius: 20px 20px 14px 14px;
         background: linear-gradient(165deg, #f8a9bd, var(--rose-deep) 55%, #b83a68); z-index: 1; }
       .cake.party .tier-top { animation: tier-drop .75s cubic-bezier(.2,.9,.3,1.3) both .05s; }
@@ -855,6 +856,144 @@
         clip-path: polygon(50% 0, 63% 37%, 100% 50%, 63% 63%, 50% 100%, 37% 63%, 0 50%, 37% 37%);
         animation: twinkle 2.2s ease-in-out infinite; }
       .rain-sprinkle { position: absolute; top: -16px; width: 11px; height: 4px; border-radius: 99px; z-index: 6; pointer-events: none; }
+
+
+      /* ---------- Fita de festa ---------- */
+      .ribbon {
+        position: relative; z-index: 2; overflow: hidden; transform: rotate(-1.4deg);
+        width: calc(100% - 28px); margin-inline: auto; border-radius: 999px;
+        background: linear-gradient(90deg, #dda94f, var(--gold) 45%, #f8e3b4 55%, #dda94f);
+        color: #4a2408; box-shadow: 0 18px 40px rgba(0,0,0,.4);
+        padding: 13px 0; margin-top: -6px;
+      }
+      .ribbon-track {
+        display: flex; width: max-content; white-space: nowrap;
+        font-weight: 700; letter-spacing: .14em; text-transform: uppercase; font-size: .92rem;
+        animation: ribbon-slide 26s linear infinite;
+      }
+      .ribbon-track span { padding-right: 18px; }
+      @keyframes ribbon-slide { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+      .hero-photo::before {
+        content: ""; position: absolute; top: -34px; right: 4px; width: 240px; height: 240px;
+        border-radius: 50%; z-index: -1; pointer-events: none;
+        background: radial-gradient(circle, rgba(238,194,122,.6), rgba(246,165,184,.22) 55%, transparent 70%);
+        animation: sun-pulse 5s ease-in-out infinite;
+      }
+      @keyframes sun-pulse { 0%,100% { transform: scale(1); opacity:.85; } 50% { transform: scale(1.14); opacity:1; } }
+      .photo-chip {
+        position: absolute; right: 18px; bottom: 22px; z-index: 3;
+        display: inline-flex; align-items: center; gap: 8px;
+        padding: 9px 16px; border-radius: 999px; font-weight: 700; font-size: .9rem;
+        color: #08344a; background: rgba(255,246,236,.92);
+        box-shadow: 0 12px 28px rgba(0,0,0,.35);
+      }
+      .photo-chip i { width: 10px; height: 10px; border-radius: 50%; flex: none;
+        background: radial-gradient(circle at 35% 30%, #ffe9b0, #e8a93d); box-shadow: 0 0 10px rgba(238,194,122,.9); }
+
+      /* ---------- Cartinha: mensagem do Isaque, grande e direta ---------- */
+      .letter .lead {
+        font-family: "DM Serif Display", Georgia, serif;
+        font-size: clamp(1.9rem, 5.4vw, 2.6rem); line-height: 1.15;
+        color: var(--rose-deep); margin: 0 0 18px;
+      }
+      .letter p { font-size: clamp(1.14rem, 3vw, 1.32rem); line-height: 1.72; }
+      .letter .amen { font-family: "Caveat", cursive; font-size: clamp(1.7rem, 4.6vw, 2.2rem);
+        font-weight: 700; color: #0f5268; margin: 4px 0 0; }
+
+      /* ---------- Praia de Cabo Frio ---------- */
+      .beach {
+        position: relative; height: 540px; border-radius: 38px; overflow: hidden;
+        border: 1px solid rgba(238,194,122,.5); box-shadow: var(--shadow);
+        background: linear-gradient(180deg, #2c4a7d 0%, #7d7fb8 26%, #e88ca0 46%, #ffd9a0 62%, #ffe9bd 68%);
+      }
+      .beach-sun {
+        position: absolute; left: 50%; top: 34%; width: 150px; height: 150px; margin-left: -75px;
+        border-radius: 50%;
+        background: radial-gradient(circle at 50% 42%, #fff8dd, #ffd166 58%, #f5a742);
+        box-shadow: 0 0 70px 26px rgba(255,205,110,.65), 0 0 170px 70px rgba(255,170,110,.35);
+        animation: beach-sun 7s ease-in-out infinite;
+      }
+      @keyframes beach-sun { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-16px); } }
+      .beach-cloud {
+        position: absolute; height: 26px; border-radius: 999px; background: rgba(255,246,236,.85);
+        filter: blur(1px); animation: cloud-drift 16s ease-in-out infinite alternate;
+      }
+      .beach-cloud::before, .beach-cloud::after {
+        content: ""; position: absolute; border-radius: 50%; background: inherit;
+      }
+      .beach-cloud::before { width: 46px; height: 46px; left: 18px; top: -24px; }
+      .beach-cloud::after { width: 34px; height: 34px; right: 16px; top: -16px; }
+      @keyframes cloud-drift { from { transform: translateX(-16px); } to { transform: translateX(30px); } }
+      .beach-bird { position: absolute; width: 34px; animation: bird-float 5s ease-in-out infinite; }
+      @keyframes bird-float { 0%,100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-11px) rotate(3deg); } }
+      .beach-sea {
+        position: absolute; left: 0; right: 0; bottom: 104px; height: 205px;
+        background:
+          repeating-linear-gradient(178deg, rgba(255,255,255,.16) 0 2px, transparent 2px 26px),
+          linear-gradient(180deg, #57c4b8 0%, #1e8fa3 42%, #0f5f7d 100%);
+      }
+      .beach-sea::before {
+        content: ""; position: absolute; left: 50%; top: 0; bottom: 0; width: 130px; margin-left: -65px;
+        background: linear-gradient(180deg, rgba(255,224,150,.75), rgba(255,224,150,.06));
+        clip-path: polygon(38% 0, 62% 0, 100% 100%, 0 100%); filter: blur(3px);
+      }
+      .wave { position: absolute; left: 0; width: 200%; height: 54px; pointer-events: none; }
+      .wave svg { display: block; width: 100%; height: 100%; }
+      .wave-1 { bottom: 282px; opacity: .55; animation: wave-slide 9s linear infinite; }
+      .wave-2 { bottom: 118px; opacity: .9; animation: wave-slide 6.5s linear infinite reverse; }
+      @keyframes wave-slide { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+      .beach-sand {
+        position: absolute; left: 0; right: 0; bottom: 0; height: 128px;
+        background:
+          radial-gradient(circle at 14% 62%, rgba(160,105,40,.35) 0 3px, transparent 4px),
+          radial-gradient(circle at 72% 40%, rgba(160,105,40,.3) 0 3px, transparent 4px),
+          radial-gradient(circle at 88% 74%, rgba(160,105,40,.35) 0 3px, transparent 4px),
+          linear-gradient(180deg, #fbe8bd, #f0cd8a 55%, #e3b96e);
+        border-radius: 50% 50% 0 0 / 26px 26px 0 0;
+      }
+      .umbrella { position: absolute; right: 7%; bottom: 30px; width: 168px; height: 190px; z-index: 4; }
+      .umbrella-canopy {
+        position: absolute; left: 0; top: 0; width: 168px; height: 86px;
+        border-radius: 168px 168px 14px 14px; transform: rotate(7deg); transform-origin: 50% 100%;
+        background: repeating-conic-gradient(from -90deg at 50% 100%, #e86a92 0 20deg, #fff6ec 20deg 40deg);
+        box-shadow: 0 16px 30px rgba(120,60,20,.35), inset 0 -12px 20px rgba(120,30,60,.22);
+      }
+      .umbrella-pole {
+        position: absolute; left: 50%; top: 62px; width: 6px; height: 128px; margin-left: -3px;
+        border-radius: 4px; background: linear-gradient(90deg, #8a5a33, #c98d54);
+        transform: rotate(7deg); transform-origin: 50% 0;
+      }
+      .towel {
+        position: absolute; right: calc(7% + 6px); bottom: 22px; width: 132px; height: 46px; z-index: 3;
+        border-radius: 8px; transform: rotate(-5deg);
+        background: repeating-linear-gradient(90deg, #1e8fa3 0 18px, #fff6ec 18px 30px, #e86a92 30px 44px, #fff6ec 44px 56px);
+        box-shadow: 0 10px 22px rgba(120,60,20,.3);
+      }
+      .starfish {
+        position: absolute; left: 9%; bottom: 44px; width: 44px; height: 44px; z-index: 4;
+        background: linear-gradient(160deg, #ffb26b, #f07f4f); transform: rotate(18deg);
+        clip-path: polygon(50% 0, 62% 34%, 98% 35%, 68% 57%, 79% 92%, 50% 70%, 21% 92%, 32% 57%, 2% 35%, 38% 34%);
+        filter: drop-shadow(0 6px 8px rgba(120,60,20,.4));
+      }
+      .beach-copy {
+        position: absolute; left: clamp(22px, 5vw, 48px); top: clamp(24px, 5vw, 44px);
+        z-index: 5; max-width: 430px; color: #fff;
+        text-shadow: 0 2px 22px rgba(20,40,80,.55), 0 1px 4px rgba(20,40,80,.6);
+      }
+      .beach-copy .script { color: #ffe3ae; font-size: clamp(2rem, 5.4vw, 2.9rem); }
+      .beach-copy h2 { margin: 2px 0 10px; }
+      .beach-copy p { margin: 0; font-size: clamp(1rem, 2.6vw, 1.14rem); line-height: 1.62; color: #fff6ec; }
+      @media (max-width: 640px) {
+        .beach { height: 500px; border-radius: 30px; }
+        .beach-sun { width: 112px; height: 112px; margin-left: -56px; top: 38%; }
+        .umbrella { width: 124px; height: 148px; right: 4%; bottom: 24px; }
+        .umbrella-canopy { width: 124px; height: 64px; }
+        .umbrella-pole { top: 46px; height: 102px; }
+        .towel { width: 104px; height: 38px; right: 5%; bottom: 16px; }
+        .starfish { left: 6%; bottom: 34px; width: 36px; height: 36px; }
+        .beach-copy { max-width: 300px; }
+      }
 
       @media (max-width: 860px) {
         .hero { min-height: auto; padding-top: 44px; }
@@ -911,8 +1050,8 @@
             <p class="script">Feliz aniversário,</p>
             <h1 id="name" aria-label="Maísa">Maísa!</h1>
             <p class="hero-sub">
-              Hoje o dia é todo seu: <strong>20 anos</strong> de você no mundo.
-              Preparei essa surpresinha pra comemorar do jeito que você merece.
+              Que Deus te abençoe, te proteja e te dê muitos anos de vida.
+              Hoje você faz <strong>20 anos</strong> — e o dia é todo seu.
             </p>
             <div class="hero-actions">
               <button class="btn btn-gold" id="party-btn" type="button">
@@ -934,11 +1073,19 @@
               <span class="num">20</span>
               <span class="anos">anos</span>
             </div>
+            <span class="photo-chip"><i aria-hidden="true"></i>Bom dia em Cabo Frio</span>
           </figure>
         </div>
 
         <a class="scroll-hint" href="#caixa">Desce que tem mais<span class="arrow" aria-hidden="true"></span></a>
       </header>
+
+      <div class="ribbon" aria-hidden="true">
+        <div class="ribbon-track">
+          <span>Feliz aniversário, Maísa ✦ 20 anos ✦ Que Deus te abençoe ✦ Tenha juízo ✦ Bom dia em Cabo Frio ✦&nbsp;</span>
+          <span>Feliz aniversário, Maísa ✦ 20 anos ✦ Que Deus te abençoe ✦ Tenha juízo ✦ Bom dia em Cabo Frio ✦&nbsp;</span>
+        </div>
+      </div>
 
       <!-- Caixa surpresa -->
       <section id="caixa">
@@ -1000,26 +1147,18 @@
       <section id="cartinha">
         <div class="wrap">
           <div class="section-head reveal">
-            <div class="script">pra você guardar</div>
-            <h2>Uma cartinha</h2>
+            <div class="script">do seu irmão, pra você</div>
+            <h2>Pra você, Maísa</h2>
           </div>
 
           <article class="letter reveal">
             <p class="script">Maísa,</p>
-            <p>
-              Hoje você completa <strong>20 anos</strong> — e eu não podia deixar esse dia passar
-              sem te dizer o quanto você é importante pra mim.
-            </p>
-            <p>
-              Que essa nova fase venha com saúde, paz, dinheiro no bolso, risada fácil e coragem
-              pra correr atrás de tudo que você sonha. Que você seja muito feliz, do seu jeito,
-              no seu tempo, cercada de gente que te quer bem.
-            </p>
-            <p>
-              Parabéns, minha irmã. Aproveita seu dia — ele é todo seu. E que venham muitos e
-              muitos anos pela frente, comigo aqui pra comemorar cada um deles com você.
-            </p>
-            <p class="sign">Com carinho, seu irmão Isaque</p>
+            <p class="lead">Feliz aniversário!</p>
+            <p>Que Deus te abençoe, te proteja e te dê muitos anos de vida.</p>
+            <p>Continue sendo essa irmã boa que você é. Fique obediente, tenha juízo…</p>
+            <p>E tenha um bom dia na praia aí em Cabo Frio. Aproveita seu dia!</p>
+            <p class="amen">Amém.</p>
+            <p class="sign">Seu irmão, Isaque</p>
           </article>
         </div>
       </section>
@@ -1044,6 +1183,31 @@
         </div>
       </section>
 
+      <!-- Praia de Cabo Frio -->
+      <section id="praia">
+        <div class="wrap">
+          <div class="beach reveal" role="img" aria-label="Ilustração do amanhecer na praia de Cabo Frio: sol nascendo sobre o mar, ondas, areia, guarda-sol e estrela-do-mar">
+            <div class="beach-sun" aria-hidden="true"></div>
+            <div class="beach-cloud" style="left:8%;top:15%;width:130px" aria-hidden="true"></div>
+            <div class="beach-cloud" style="right:10%;top:10%;width:104px;animation-delay:2.5s" aria-hidden="true"></div>
+            <svg class="beach-bird" style="left:20%;top:24%" viewBox="0 0 34 14" fill="none" stroke="#20365e" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M2 10 Q9 2 17 10 Q25 2 32 10"/></svg>
+            <svg class="beach-bird" style="right:24%;top:19%;width:26px;animation-delay:1.4s" viewBox="0 0 34 14" fill="none" stroke="#20365e" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M2 10 Q9 2 17 10 Q25 2 32 10"/></svg>
+            <div class="beach-sea" aria-hidden="true"></div>
+            <div class="wave wave-1" aria-hidden="true"><svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0,30 Q60,6 120,30 T240,30 T360,30 T480,30 T600,30 T720,30 T840,30 T960,30 T1080,30 T1200,30 T1320,30 T1440,30 L1440,60 L0,60 Z" fill="#a8e6dc"/></svg></div>
+            <div class="wave wave-2" aria-hidden="true"><svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0,30 Q60,6 120,30 T240,30 T360,30 T480,30 T600,30 T720,30 T840,30 T960,30 T1080,30 T1200,30 T1320,30 T1440,30 L1440,60 L0,60 Z" fill="#fff6ec"/></svg></div>
+            <div class="beach-sand" aria-hidden="true"></div>
+            <div class="towel" aria-hidden="true"></div>
+            <div class="umbrella" aria-hidden="true"><span class="umbrella-pole"></span><span class="umbrella-canopy"></span></div>
+            <div class="starfish" aria-hidden="true"></div>
+            <div class="beach-copy">
+              <div class="script">e pra fechar…</div>
+              <h2>Bom dia na praia, Maísa!</h2>
+              <p>Aproveita Cabo Frio, comemora seus 20 anos — e volta com juízo, viu?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <!-- Finale -->
       <section class="finale">
         <div class="wrap reveal">
@@ -1052,7 +1216,7 @@
           </svg>
           <div class="script">Parabéns,</div>
           <h2>Maísa!</h2>
-          <p>Que os 20 sejam só o começo da melhor fase da sua vida. Feliz aniversário, minha irmã!</p>
+          <p>Que Deus te abençoe e te proteja sempre. Feliz 20 anos, minha irmã!</p>
 
           <div class="cake-stage" id="cake-stage" aria-hidden="true">
             <div class="cake-sparkles">
@@ -1083,7 +1247,7 @@
         </div>
       </section>
 
-      <footer>Feito com carinho para o seu dia &bull; 30 de dezembro</footer>
+      <footer>Do seu irmão Isaque &bull; 30 de dezembro &bull; Cabo Frio</footer>
     </main>
 
     <button class="music-btn" id="music-btn" type="button" aria-pressed="false" aria-label="Tocar a música de parabéns">
@@ -1129,7 +1293,7 @@
         var ctx = canvas.getContext("2d");
         var particles = [];
         var rafId = null;
-        var COLORS = ["#f6a5b8", "#e86a92", "#eec27a", "#f6ddab", "#cdb0e0", "#fff6ec"];
+        var COLORS = ["#f6a5b8", "#e86a92", "#eec27a", "#f6ddab", "#7fd8c4", "#fff6ec"];
 
         function resizeCanvas() {
           var dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -1378,24 +1542,24 @@
 
         /* ---------- 20 wishes ---------- */
         var WISHES = [
+          "Muitos anos de vida",
+          "Deus te abençoando",
           "Saúde de sobra",
           "Paz no coração",
-          "Amor de verdade",
+          "Juízo (só um pouquinho)",
           "Risada todo dia",
+          "Praia todo ano",
           "Dinheiro no bolso",
           "Sonhos saindo do papel",
-          "Viagens inesquecíveis",
           "Amigos de verdade",
           "Coragem pra tentar",
-          "Sorte na hora certa",
-          "Casa cheia de gente boa",
-          "Comida boa, sem culpa",
-          "Descanso merecido",
+          "Família sempre perto",
+          "Amor de verdade",
+          "Viagens inesquecíveis",
           "Orgulho de si mesma",
-          "Novas conquistas",
-          "Música que arrepia",
+          "Descanso merecido",
+          "Comida boa, sem culpa",
           "Abraços apertados",
-          "Tempo só pra você",
           "Motivos pra comemorar",
           "Um ano lindo, do seu jeito"
         ];
@@ -1461,7 +1625,7 @@
         var BALLOON_COLORS = [
           "radial-gradient(circle at 32% 28%, #ffd3de, #e86a92 72%)",
           "radial-gradient(circle at 32% 28%, #fbeecd, #dda94f 72%)",
-          "radial-gradient(circle at 32% 28%, #ecdcf7, #9b72c4 72%)",
+          "radial-gradient(circle at 32% 28%, #d9f6ec, #3fae97 72%)",
           "radial-gradient(circle at 32% 28%, #d8f3dc, #52b788 72%)",
           "radial-gradient(circle at 32% 28%, #d6eaf8, #5dade2 72%)"
         ];
